@@ -21,5 +21,10 @@
         'eslint-plugin-storybook',
       ],
     },
+    /** Only TypeScript <7 until @typescript-eslint supports TypeScript 7 (peer: <6.1.0) */
+    {
+      matchDepNames: ['typescript'],
+      allowedVersions: '<7',
+    },
   ],
 }
