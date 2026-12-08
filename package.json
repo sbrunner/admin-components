@@ -37,14 +37,14 @@
     "@typescript-eslint/parser": "8.74.0",
     "@eslint/js": "10.0.1",
     "@eslint/eslintrc": "3.3.7",
-    "chromatic": "18.15.3",
+    "chromatic": "18.15.5",
     "eslint": "10.16.0",
     "eslint-plugin-storybook": "10.6.8",
     "globals": "17.14.0",
     "hast-util-to-html": "9.0.7",
     "lowlight": "3.3.0",
     "storybook": "10.6.8",
-    "typescript": "6.0.3",
+    "typescript": "7.0.2",
     "vite": "8.4.0"
   },
   "eslintConfig": {
